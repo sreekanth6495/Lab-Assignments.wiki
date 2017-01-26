@@ -14,18 +14,18 @@ Ans) # UML CLASS DIAGRAM
 
 # 5 tasks
 
-https://github.com/sreekanth6495/Lab-Assignments/blob/master/LAB-1/Documentation/issues.PNG
+![](https://github.com/sreekanth6495/Lab-Assignments/blob/master/LAB-1/Documentation/issues.PNG)
 
 # Graphs
 
 ## Graph 1
 
-https://github.com/sreekanth6495/Lab-Assignments/blob/master/LAB-1/Documentation/milestone1.PNG
+![](https://github.com/sreekanth6495/Lab-Assignments/blob/master/LAB-1/Documentation/milestone1.PNG)
 
 ## Graph 2
 
-https://github.com/sreekanth6495/Lab-Assignments/blob/master/LAB-1/Documentation/milestone2.PNG
+![](https://github.com/sreekanth6495/Lab-Assignments/blob/master/LAB-1/Documentation/milestone2.PNG)
 
 ## Graph 3
 
-https://github.com/sreekanth6495/Lab-Assignments/blob/master/LAB-1/Documentation/milestone3.PNG
+![](https://github.com/sreekanth6495/Lab-Assignments/blob/master/LAB-1/Documentation/milestone3.PNG)
