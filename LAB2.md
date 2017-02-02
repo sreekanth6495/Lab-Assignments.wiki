@@ -52,3 +52,10 @@ This is the actual implementation of home page
 This is the screenshot of the jslint
 
 ![](https://github.com/sreekanth6495/Lab-Assignments/blob/master/LAB-2/Documentation/jslint.png)
+
+
+References:
+1. https://docs.angularjs.org/guide/directive
+2. https://developer.yahoo.com/weather/
+3. https://developers.google.com/maps/documentation/javascript/
+4. http://stackoverflow.com/
