@@ -1,4 +1,4 @@
-**Create Wireframes and a web application with at least 3 pages**:
+# **Create Wireframes and a web application with at least 3 pages**:
 
 Below are the wireframes:
 
@@ -18,7 +18,7 @@ If you user clicks on route and weather the the following link is displayed.
 
 ![](https://github.com/sreekanth6495/Lab-Assignments/blob/master/LAB-2/Documentation/map.PNG)
 
-****Login:** Create 2 buttons login, register. **
+# **Login: Create 2 buttons login, register. **
 **On clicking register button, page needs to transition to register page. **
 **On clicking login, it navigates to home page.**
 
@@ -26,13 +26,13 @@ This is the actual implementation of login page
 
 ![](https://github.com/sreekanth6495/Lab-Assignments/blob/master/LAB-2/Documentation/loginpage.png)
 
-****Register:** Should have a form to take basic information from the user.**
+# **Register:Should have a form to take basic information from the user.**
 
 This is the actual implementation of register page
 
 ![](https://github.com/sreekanth6495/Lab-Assignments/blob/master/LAB-2/Documentation/registerpage.png)
 
-****Home**: Home page should use external web service to mark Start and End Points using Google Map Web Services and also display the weather details for both the places. Location should autoc omplete feature for input.**
+# **Home: Home page should use external web service to mark Start and End Points using Google Map Web Services and also display the weather details for both the places. Location should autoc omplete feature for input.**
 
 This is the actual implementation of home page
 
@@ -47,7 +47,7 @@ This is the actual implementation of home page
 
 
 
-**Code Quality: Check the quality of your code usingJavaScript Code Quality ToolJSLint http://www.jslint.com/**
+# **Code Quality: Check the quality of your code usingJavaScript Code Quality ToolJSLint http://www.jslint.com/**
 
 This is the screenshot of the jslint
 
