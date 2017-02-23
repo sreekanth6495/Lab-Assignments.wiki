@@ -20,7 +20,20 @@
 
 ![](https://github.com/sreekanth6495/Lab-Assignments/blob/master/LAB-5/Documentation/6.PNG)
 
+# This is the second example of a account created in the app, the photo is choosen from the gallery.
 
+![](https://github.com/sreekanth6495/Lab-Assignments/blob/master/LAB-5/Documentation/4.PNG)
+
+# This is what the home page shows after clicking on the Signup button
+
+![](https://github.com/sreekanth6495/Lab-Assignments/blob/master/LAB-5/Documentation/7.PNG)
+
+
+# References 
+
+1. https://developers.google.com/maps/documentation/android-api/
+2. http://stackoverflow.com/
+3. https://docs.google.com/spreadsheets/d/1AQ5K6UB367-0U7MKoRJzoUh2KAxbwU8eqLids-JxlmU/edit?ts=587669dc#gid=1973386343
 
 
 
