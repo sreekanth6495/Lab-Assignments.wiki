@@ -14,7 +14,7 @@
 ### My application in menu
 ![menu](https://github.com/sreekanth6495/Lab-Assignments/blob/master/LAB-6/Documentation/wear/appicon.JPG)
 ### Maps with marker showing my location
-![2\](https://github.com/sreekanth6495/Lab-Assignments/blob/master/LAB-6/Documentation/wear/home.JPG)
+![2](https://github.com/sreekanth6495/Lab-Assignments/blob/master/LAB-6/Documentation/wear/home.JPG)
 ### If we long press on app it will shows us quit button. If we click on quit button it will ext from application
 ![quit](https://github.com/sreekanth6495/Lab-Assignments/blob/master/LAB-6/Documentation/wear/quit.JPG)
 
