@@ -1,0 +1,1 @@
+https://us-west-2.console.aws.amazon.com/elasticbeanstalk/home?region=us-west-2#/environment/dashboard?applicationName=aselab10&environmentId=e-cqcnypmky5
