@@ -28,3 +28,5 @@ Then the Node js folder is deployed in Amzaon aws
 ![](https://github.com/sreekanth6495/Lab-Assignments/blob/master/LAB-10/Documentation/3.PNG)
 ###Link:
 https://us-west-2.console.aws.amazon.com/elasticbeanstalk/home?region=us-west-2#/environment/dashboard?applicationName=aselab10&environmentId=e-cqcnypmky5
+
+ Environment ID: e-cqcnypmky5, URL: Sample-env-2.evcpjjcxb8.us-west-2.elasticbeanstalk.com 
